@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- SYNTHETIC fixture: pre-27.3 shape — no AppAuthorizationRecords key at all. -->
+<plist version="1.0">
+<dict>
+	<key>KnownClients</key>
+	<array>
+		<string>com.apple.controlcenter</string>
+		<string>com.apple.chronod</string>
+	</array>
+	<key>LastAuthorizationStatusEventDate</key>
+	<date>2026-11-11T17:47:03Z</date>
+</dict>
+</plist>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- SYNTHETIC fixture: bundle identifiers and values are invented for tests, not from a real Mac. -->
+<plist version="1.0">
+<dict>
+	<key>AppAuthorizationRecords</key>
+	<dict>
+		<key>com.example.windowmanager</key>
+		<integer>1</integer>
+		<key>com.example.hiddenhelper</key>
+		<integer>0</integer>
+	</dict>
+	<key>KnownClients</key>
+	<array>
+		<string>com.apple.controlcenter</string>
+		<string>com.example.windowmanager</string>
+	</array>
+	<key>LastAuthorizationStatusEventDate</key>
+	<date>2026-12-01T09:15:00Z</date>
+</dict>
+</plist>
