@@ -1,5 +1,7 @@
 # OverrideLedger
 
+[![CI](https://github.com/00xmorty/overrideledger/actions/workflows/ci.yml/badge.svg)](https://github.com/00xmorty/overrideledger/actions/workflows/ci.yml)
+
 Read a Mac's `AppAuthorizationRecords` state — the records behind the macOS 27.3
 "System & App Protection Override" indicator — and see which bundles have a
 record, whether the indicator is active or **suppressed**, and what changed
